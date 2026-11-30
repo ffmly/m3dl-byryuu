@@ -43,6 +43,8 @@ Exemple avec **TD + TP** : examen 12, TD 14 et TP 16 donnent `12 × 0,60 + 14 ×
 
 La moyenne du semestre tient compte du coefficient de chaque matière : une note de 13 avec coefficient 2 et une note de 11 avec coefficient 1 donnent `(13 × 2 + 11 × 1) / 3 = 12,33`. Lorsque les deux semestres sont renseignés, la moyenne annuelle est leur moyenne simple.
 
+Le statut annuel affiché par le site principal utilise un seuil fixe de 10/20 : une moyenne annuelle d'au moins 10 est marquée comme admise. Ce statut est calculé par l'application à partir des notes saisies.
+
 ## Version simple sans 3D
 
 Le dossier `draft/` est un site autonome et séparé du projet Vite principal. Il possède ses propres fichiers et ses propres instructions dans `draft/README.md`.
