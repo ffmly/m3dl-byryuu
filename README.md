@@ -45,6 +45,8 @@ La moyenne du semestre tient compte du coefficient de chaque matière : une note
 
 Le statut annuel affiché par le site principal utilise un seuil fixe de 10/20 : une moyenne annuelle d'au moins 10 est marquée comme admise. Ce statut est calculé par l'application à partir des notes saisies.
 
+Le site principal n'affiche une moyenne annuelle que si les deux semestres contiennent au moins une matière. Pour une moyenne annuelle positive, il affiche **Admis(e)** à partir de 10, **Rattrapage** de 9 inclus à moins de 10, et **Redoublement** en dessous de 9. Une moyenne annuelle de 0 est affichée comme **Données incomplètes**.
+
 ## Version simple sans 3D
 
 Le dossier `draft/` est un site autonome et séparé du projet Vite principal. Il possède ses propres fichiers et ses propres instructions dans `draft/README.md`.
