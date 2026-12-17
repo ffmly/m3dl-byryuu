@@ -66,3 +66,7 @@ Le nom du fichier exporté indique l'année affichée au moment de la sauvegarde
 - `npm run dev` — serveur de développement
 - `npm run build` — build de production
 - `npm run preview` — prévisualisation du build
+
+## Journal de maintenance
+
+- 2026-12-17 — `npm run build` a réussi. Vite signale que le bundle JavaScript minifié dépasse 500 Ko ; envisager de séparer le code si le temps de chargement devient gênant.
