@@ -61,6 +61,8 @@ Pour déplacer vos notes vers un autre navigateur ou appareil : cliquez sur **Sa
 
 Le nom du fichier exporté indique l'année affichée au moment de la sauvegarde, mais son contenu comprend les matières enregistrées pour les cinq années. Une seule sauvegarde suffit donc pour conserver toutes les années saisies dans le site principal.
 
+Le bouton **Partager mes résultats** prépare un texte avec l'année, le semestre et leurs moyennes disponibles. Il ne contient pas les matières ni leurs notes individuelles. Sur un appareil compatible, le site ouvre le menu de partage ; sinon, il copie ce texte dans le presse-papiers. Pour transférer toutes vos matières, utilisez **Sauvegarder** et **Charger** plutôt que ce bouton.
+
 ## Scripts
 
 - `npm run dev` — serveur de développement
