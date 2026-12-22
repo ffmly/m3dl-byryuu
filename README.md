@@ -57,6 +57,8 @@ Les deux versions enregistrent les matières dans le stockage local du navigateu
 
 Le chargement d'un fichier JSON valide remplace les données actuellement affichées dans le site principal et enregistre immédiatement le contenu importé dans le navigateur. Exportez d'abord les données présentes si vous souhaitez pouvoir les restaurer.
 
+Si **Charger** refuse un fichier, vérifiez qu'il s'agit d'un JSON exporté par **Sauvegarder**. L'importation attend des données pour les cinq années, avec deux listes de matières par année ; un fichier JSON quelconque ne suffit pas.
+
 Pour déplacer vos notes vers un autre navigateur ou appareil : cliquez sur **Sauvegarder** dans le site principal, conservez le fichier JSON téléchargé, puis ouvrez le site principal sur l'autre appareil et cliquez sur **Charger** pour sélectionner ce fichier. Vérifiez les matières affichées après l'importation. Le fichier contient vos notes : gardez-le dans un emplacement privé.
 
 Le nom du fichier exporté indique l'année affichée au moment de la sauvegarde, mais son contenu comprend les matières enregistrées pour les cinq années. Une seule sauvegarde suffit donc pour conserver toutes les années saisies dans le site principal.
