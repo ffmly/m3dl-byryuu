@@ -14,6 +14,8 @@ npm install
 npm run dev
 ```
 
+Pour une installation propre et reproductible à partir de `package-lock.json`, utilisez `npm ci` à la place de `npm install`.
+
 Ouvrez ensuite l'adresse affichée par Vite, généralement `http://localhost:5173`.
 
 ## Créer la version de production
