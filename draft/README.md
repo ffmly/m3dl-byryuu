@@ -30,6 +30,8 @@ Chaque matière sauvegarde sa propre répartition. Une matière peut donc utilis
 
 Les matières de cette version sont enregistrées dans le stockage local du navigateur. Elles restent distinctes de celles du site principal et ne suivent pas automatiquement un changement de navigateur, d'appareil ou d'adresse du site. Effacer les données du navigateur supprime cette sauvegarde locale.
 
+Cette version simple ne propose pas de bouton d'exportation ou d'importation JSON. Les boutons **Sauvegarder** et **Charger** du site principal ne transfèrent pas les matières de `draft/`.
+
 ## Fichiers
 
 - `index.html` — contenu et formulaire
