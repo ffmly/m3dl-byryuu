@@ -57,6 +57,8 @@ Le dossier `draft/` est un site autonome et séparé du projet Vite principal. I
 
 Les deux versions enregistrent les matières dans le stockage local du navigateur, avec des données séparées. Ouvrir la version simple ne transfère pas les matières du site principal. Pour conserver une copie des notes du site principal avant d'effacer les données du navigateur ou de changer d'appareil, utilisez ses boutons de sauvegarde et de chargement de fichier JSON.
 
+Le stockage local dépend aussi de l'adresse du site : les matières saisies sur `http://localhost:5173` ne s'affichent pas automatiquement sur un domaine déployé. Exportez un fichier JSON depuis la première adresse, puis importez-le sur la seconde pour retrouver les matières.
+
 Le chargement d'un fichier JSON valide remplace les données actuellement affichées dans le site principal et enregistre immédiatement le contenu importé dans le navigateur. Exportez d'abord les données présentes si vous souhaitez pouvoir les restaurer.
 
 Si **Charger** refuse un fichier, vérifiez qu'il s'agit d'un JSON exporté par **Sauvegarder**. L'importation attend des données pour les cinq années, avec deux listes de matières par année ; un fichier JSON quelconque ne suffit pas.
