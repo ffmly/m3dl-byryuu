@@ -78,3 +78,4 @@ Le bouton **Partager mes résultats** prépare un texte avec l'année, le semest
 ## Journal de maintenance
 
 - 2026-12-17 — `npm run build` a réussi. Vite signale que le bundle JavaScript minifié dépasse 500 Ko ; envisager de séparer le code si le temps de chargement devient gênant.
+- 2026-12-28 — Nouveau build de production réussi ; l'avertissement Vite persiste pour le bundle JavaScript de 520,09 Ko.
