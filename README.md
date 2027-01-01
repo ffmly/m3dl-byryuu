@@ -43,6 +43,8 @@ Une case de note laissée vide est calculée comme 0 dans la moyenne de la mati�
 
 Le formulaire accepte des notes de 0 à 20 par pas de 0,25 et un coefficient entier de 1 à 10 pour chaque matière.
 
+Les suggestions de matières dépendent de l'année et du semestre sélectionnés. Choisir une suggestion remplit son nom, son coefficient et son type de contrôle ; les notes restent à saisir. Vous pouvez aussi écrire un nom de matière librement.
+
 Exemple avec **TD + TP** : examen 12, TD 14 et TP 16 donnent `12 × 0,60 + 14 × 0,20 + 16 × 0,20 = 13,20`. Les deux notes de contrôle continu reçoivent chacune la moitié des 40%.
 
 La moyenne du semestre tient compte du coefficient de chaque matière : une note de 13 avec coefficient 2 et une note de 11 avec coefficient 1 donnent `(13 × 2 + 11 × 1) / 3 = 12,33`. Lorsque les deux semestres sont renseignés, la moyenne annuelle est leur moyenne simple.
